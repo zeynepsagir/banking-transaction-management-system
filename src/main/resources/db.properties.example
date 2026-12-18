@@ -1,0 +1,5 @@
+# Copy this file to db.properties (which is git-ignored) and fill in your values.
+# Environment variables DB_URL, DB_USER and DB_PASSWORD override these.
+db.url=jdbc:mysql://localhost:3306/banking_db
+db.user=root
+db.password=
